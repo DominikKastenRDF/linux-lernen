@@ -33,6 +33,9 @@ jobs:
           cp daten/einkauf.txt arbeit/kopie.txt
           mv arbeit/kopie.txt arbeit/liste.txt
           ls arbeit
+          mkdir -p backup
+          cp daten/einkauf.txt backup/einkauf.txt
+          ls backup
 
       - name: Temporäre Datei löschen
         run: |
